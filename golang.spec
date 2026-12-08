@@ -1,4 +1,4 @@
-%global go_version 1.27.4
+%global go_version 1.27.5
 %global go_release 1
 %global debug_package %{nil}
 
