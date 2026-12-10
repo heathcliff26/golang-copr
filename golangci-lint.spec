@@ -1,5 +1,5 @@
-%global gocilint_version 2.15.0
-%global gocilint_release 2
+%global gocilint_version 2.16.0
+%global gocilint_release 1
 %global debug_package %{nil}
 
 Name:           golangci-lint
