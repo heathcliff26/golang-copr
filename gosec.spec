@@ -1,5 +1,5 @@
-%global gosec_version 2.30.0
-%global gosec_release 2
+%global gosec_version 2.31.0
+%global gosec_release 1
 %global debug_package %{nil}
 
 Name:           gosec
